@@ -23,7 +23,7 @@
 |------|--------:|----------|
 | [domains.lst](domains.lst) | 2615 | Домены для маршрутизации |
 | [cidr.lst](cidr.lst)       | 71 | IP-подсети (CIDR) для маршрутизации |
-| [rknasnblock.lst](rknasnblock.lst) | 43430 | IPv4-подсети RKN ASN block |
+| [rknasnblock.lst](rknasnblock.lst) | 43467 | IPv4-подсети RKN ASN block |
 | [roblox.lst](roblox.lst)   | 15 | Домены и IP-подсети Roblox |
 | [bungie_notapir.lst](bungie_notapir.lst) | 9 | Домены и IP-подсети Bungie (Destiny/Marathon) |
 | [sonypsn.lst](sonypsn.lst) | 67 | Домены и IP-подсети Sony PlayStation Network |
@@ -264,4 +264,4 @@
 
 ---
 
-*Последнее обновление: 2026-11-28 12:06:40*
+*Последнее обновление: 2026-12-10 20:24:18*
