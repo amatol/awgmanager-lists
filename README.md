@@ -23,7 +23,7 @@
 |------|--------:|----------|
 | [domains.lst](domains.lst) | 2615 | Домены для маршрутизации |
 | [cidr.lst](cidr.lst)       | 73 | IP-подсети (CIDR) для маршрутизации |
-| [rknasnblock.lst](rknasnblock.lst) | 47264 | IPv4-подсети RKN ASN block |
+| [rknasnblock.lst](rknasnblock.lst) | 47230 | IPv4-подсети RKN ASN block |
 | [roblox.lst](roblox.lst)   | 15 | Домены и IP-подсети Roblox |
 | [bungie_notapir.lst](bungie_notapir.lst) | 9 | Домены и IP-подсети Bungie (Destiny/Marathon) |
 | [sonypsn.lst](sonypsn.lst) | 90 | Домены и IP-подсети Sony PlayStation Network |
@@ -162,6 +162,7 @@
 | [dw](services/dw/dw.lst) | 0 | 26 | 2026-11-08 21:59:09 |
 | [ea](services/ea/ea.lst) | 0 | 166 | 2026-12-19 21:08:23 |
 | [ebay](services/ebay/ebay.lst) | 0 | 44 | 2026-12-19 21:08:23 |
+| [efootball](services/efootball/efootball.lst) | 31 | 214 | 2026-12-24 16:44:44 |
 | [element](services/element/element.lst) | 0 | 17 | 2026-11-08 21:59:09 |
 | [envato_com](services/envato_com/envato_com.lst) | 0 | 28 | 2026-12-19 21:08:23 |
 | [epic_games](services/epic_games/epic_games.lst) | 0 | 226 | 2026-12-19 21:08:23 |
@@ -255,6 +256,7 @@
 | [whatsapp](services/whatsapp/whatsapp.lst) | 0 | 43 | 2026-11-08 21:59:09 |
 | [wikipedia](services/wikipedia/wikipedia.lst) | 0 | 7 | 2026-11-08 21:59:09 |
 | [windsurf](services/windsurf/windsurf.lst) | 8 | 66 | 2026-12-19 21:08:23 |
+| [world_of_warplanes](services/world_of_warplanes/world_of_warplanes.lst) | 8 | 10 | 2026-12-24 16:44:44 |
 | [wot](services/wot/wot.lst) | 0 | 24 | 2026-12-19 21:08:23 |
 | [wunderground](services/wunderground/wunderground.lst) | 0 | 68 | 2026-12-19 21:08:23 |
 | [xbox](services/xbox/xbox.lst) | 0 | 424 | 2026-11-08 21:59:09 |
@@ -264,4 +266,4 @@
 
 ---
 
-*Последнее обновление: 2026-12-19 21:10:40*
+*Последнее обновление: 2026-12-24 16:47:07*
